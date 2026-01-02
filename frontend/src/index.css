@@ -1,0 +1,298 @@
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background-color: #121212;
+  color: #ffffff;
+}
+
+/* Links */
+a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #1db954;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* Buttons */
+button {
+  background-color: #1db954;
+  color: black;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background-color: #1ed760;
+}
+
+/* Inputs */
+input {
+  background-color: #181818;
+  color: white;
+  border: 1px solid #333;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+input:focus {
+  outline: none;
+  border-color: #1db954;
+}
+
+/* Page spacing */
+.page {
+  padding: 25px;
+}
+
+/* Card UI (songs, albums) */
+.card {
+  background-color: #181818;
+  padding: 15px;
+  border-radius: 10px;
+  transition: background 0.2s;
+}
+
+.card:hover {
+  background-color: #202020;
+}
+
+
+
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 220px;
+  height: 100vh;
+  background-color: #000;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.logo {
+  color: #1db954;
+  margin-bottom: 30px;
+}
+
+.nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.nav-links a {
+  color: #b3b3b3;
+  font-size: 16px;
+}
+
+.nav-links a:hover {
+  color: white;
+}
+
+.logout-btn {
+  margin-top: auto;
+  background-color: transparent;
+  color: #b3b3b3;
+  border: 1px solid #333;
+}
+
+.logout-btn:hover {
+  color: white;
+  border-color: #1db954;
+}
+
+/* Push main content right */
+.page {
+  margin-left: 220px;
+}
+
+/* ===== Spotify-style Song Grid ===== */
+
+.song-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.song-card {
+  background-color: #181818;
+  padding: 15px;
+  border-radius: 12px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.song-card:hover {
+  background-color: #202020;
+  transform: scale(1.02);
+}
+
+.album-art {
+  height: 150px;
+  background-color: #333;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+.artist {
+  color: #b3b3b3;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.audio-player {
+  width: 100%;
+}
+
+.song-actions {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.delete-btn {
+  background-color: transparent;
+  border: 1px solid red;
+  color: red;
+}
+
+/* ===== Auth Pages (Spotify Style) ===== */
+
+.auth-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #121212;
+}
+
+.auth-card {
+  background-color: #181818;
+  padding: 40px;
+  width: 350px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.auth-card h2 {
+  margin-bottom: 20px;
+}
+
+.auth-card input {
+  width: 100%;
+  margin-bottom: 15px;
+}
+
+.auth-card button {
+  width: 100%;
+  margin-top: 10px;
+}
+
+.auth-link {
+  margin-top: 20px;
+  color: #b3b3b3;
+  font-size: 14px;
+}
+
+/* ===== Dashboard Sections ===== */
+
+.section-title {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+/* Card Grid */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
+
+/* Cards */
+.card {
+  background-color: #181818;
+  padding: 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.card:hover {
+  background-color: #202020;
+  transform: scale(1.03);
+}
+
+/* Stat cards */
+.stat-card {
+  text-align: center;
+  font-size: 16px;
+}
+
+/* Action cards */
+.action-card {
+  text-align: center;
+  font-weight: 600;
+}
+
+.page {
+  padding: 30px;
+  color: white;
+}
+
+.profile-card {
+  background: #181818;
+  padding: 25px;
+  border-radius: 12px;
+  width: 320px;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #1db954;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.profile-info p {
+  margin: 6px 0;
+  color: #b3b3b3;
+}
+
+.logout-btn {
+  margin-top: 20px;
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
